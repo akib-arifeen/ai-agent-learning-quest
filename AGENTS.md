@@ -47,15 +47,20 @@ Applies to anything the owner asks: a new idea, a feature, a fix, "continue", a 
    - **Preference:** choices of taste or direction (look, feel, tone, trade-offs) where the
      owner's opinion decides.
    - **Constraints:** deadline, budget, must-use or must-avoid.
-   Ask only questions whose answer would change what gets built. Ask them together, at most
-   four at a time, each with a recommended default and the reason, so "go with your defaults"
-   is a valid answer.
-3. **Scale to the request.** Typo or obvious fix: no questions. Small change: at most one,
-   only if a real choice exists. Feature: purpose, success indicator, preferences. New idea:
-   the full `explore-idea` (research plus the whys).
-4. **Say the assumptions, then act.** Before building, state in a line or two what was
+   Ask only questions whose answer would change what gets built, each with a recommended
+   default and the reason, so "go with your defaults" is a valid answer.
+3. **Work together, not a quiz.** Every round gives the owner something as well as asking:
+   research findings, a draft, options with a recommendation, a sketch of the flow. The owner
+   reacts to concrete material instead of answering a form. Ask in small related batches,
+   build on the answers, and keep going as long as it is useful: a new project can take many
+   rounds until the plan is solid; a fix takes none. Stop asking when the remaining unknowns
+   would not change the plan, and say so.
+4. **Scale to the request.** Typo or obvious fix: no questions. Small change: one question at
+   most, only if a real choice exists. Feature: purpose, success indicator, preferences. New
+   idea or new project: a proper brainstorm (`explore-idea`), as many rounds as it needs.
+5. **Say the assumptions, then act.** Before building, state in a line or two what was
    assumed and what was found by research, so the owner can correct it cheaply.
-5. **Aim for the best, not the first.** Where it matters, propose a better option than the one
+6. **Aim for the best, not the first.** Where it matters, propose a better option than the one
    asked for, with the reason, and let the owner choose.
 
 ## Flexible by design

@@ -159,11 +159,15 @@ Board: GitHub Project "Akib HQ" (fields: Purpose, Stage, Agent, Type, Risk, Cost
 
 ## This project
 
-- **Purpose:** helping (secondary: impact). See the purpose table above for what
-  "done" means.
-- **What it is:** (one sentence)
-- **Stack:**
-- **Run:** `...`
-- **Test / verify:** `...`
-- **Deploy / demo:**
-- **Notes for agents:** anything non-obvious about this codebase.
+- **Purpose:** helping (secondary: impact). Started to help someone; aimed at a course that
+  helps people learn to build with AI coding agents.
+- **What it is:** Creative AI Agent Quest, a gamified AI-coached course (quests, XP, streaks,
+  badges, an AI coach "Spark", a mentor view, an MCP endpoint for the learner's own agent).
+- **Stack:** Next.js + React + TypeScript, Postgres (Neon), Vercel Blob, Cloudflare Workers AI
+  via an OpenAI-compatible client, in-house auth (Google, email code, password).
+- **Run:** `npm install && npm run dev` (needs `.env.development.local`, see README; it points at
+  a separate test database).
+- **Test / verify:** `npx tsc --noEmit && npx eslint src && npm test`
+- **Deploy / demo:** Vercel, https://creative-ai-agent-quest.vercel.app
+- **Notes for agents:** quest wording lives only in `src/lib/quest.ts`. Real learners' data is
+  in production; never point local runs at the production database. Never commit MCP tokens.

@@ -144,8 +144,10 @@ section below. The primary purpose sets which stages apply and what "done" means
 | Portfolio | live demo + README + case study | Build → Polish → Present |
 | Coursework | submitted on time, meets the rubric | Rubric → Build → Submit |
 
-Upgrade a purpose only on evidence (strangers using a hobby project). Kill tests: unused
-personal tools are archived; finished portfolio pieces are frozen, not polished forever.
+**The owner directs.** Projects do not need a verdict: some are unclear, quiet or may never be
+continued, and that is fine. Agents never ask the owner to rank, keep or drop a project, and
+never change a purpose or status on their own; they follow the owner's direction and may
+mention an observation once, without pressing.
 
 ## Feature stages and gates
 

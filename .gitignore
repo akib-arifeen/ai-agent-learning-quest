@@ -45,38 +45,3 @@ next-env.d.ts
 .claude/
 skills-lock.json
 
-# agent-kit: commit skills so every agent and device sees them
-!.claude/
-.claude/*
-!.claude/skills/
-.claude/skills/*
-!.claude/skills/.agent-kit-managed
-!.agents/
-.agents/*
-!.agents/skills/
-.agents/skills/*
-!.agents/skills/.agent-kit-managed
-!.agents/workflows/
-.agents/workflows/*
-!.claude/skills/build-issue/
-!.agents/skills/build-issue/
-!.agents/workflows/build-issue.md
-!.claude/skills/explore-idea/
-!.agents/skills/explore-idea/
-!.agents/workflows/explore-idea.md
-!.claude/skills/new-project/
-!.agents/skills/new-project/
-!.agents/workflows/new-project.md
-!.claude/skills/plan-feature/
-!.agents/skills/plan-feature/
-!.agents/workflows/plan-feature.md
-!.claude/skills/portfolio-finish/
-!.agents/skills/portfolio-finish/
-!.agents/workflows/portfolio-finish.md
-!.claude/skills/review-pr/
-!.agents/skills/review-pr/
-!.agents/workflows/review-pr.md
-!.claude/skills/weekly-review/
-!.agents/skills/weekly-review/
-!.agents/workflows/weekly-review.md
-# agent-kit: end
